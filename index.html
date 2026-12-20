@@ -96,7 +96,7 @@
       <p class="eyebrow">Your time. Your topics.</p>
       <h1>Privacy policy.</h1>
       <p class="intro">YouTube Focus helps you make room for learning, without building a profile of your viewing habits.</p>
-      <p class="date">Effective and last updated: <time datetime="2026-12-16">December 16, 2026</time> &middot; Extension version 1.0.0</p>
+      <p class="date">Effective and last updated: <time datetime="2026-12-19">December 19, 2026</time> &middot; Extension version 1.0.3</p>
     </div>
     <aside class="summary" aria-labelledby="summary-heading">
       <h2 id="summary-heading">The short version</h2>
@@ -130,7 +130,7 @@
       <section aria-labelledby="network-heading">
         <h2 id="network-heading">4. Requests to YouTube</h2>
         <p>To verify a video's title and publisher, the extension requests YouTube's public oEmbed metadata using that video's URL. If you approve a channel by its channel ID, it may also request the channel's public page to resolve its canonical identity.</p>
-        <p>These HTTPS requests go directly to YouTube, without cookies or account credentials attached by the extension. YouTube receives the requested video or channel identifier and normal network information such as your IP address and request headers. These requests are necessary for the filtering feature.</p>
+        <p>These HTTPS requests go directly to YouTube. Public oEmbed requests do not include cookies or account credentials. Channel-page requests may include your existing YouTube cookies so YouTube can honor consent you have already provided. The extension does not read cookie values, change your consent, or follow channel-lookup redirects to the consent site. YouTube receives the requested video or channel identifier and normal network information such as your IP address and request headers. These requests are necessary for the filtering feature.</p>
         <p>YouTube itself may separately use accounts, cookies, advertisements, and other data processing when you visit its site. Those practices are governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, not this policy.</p>
       </section>
       <section aria-labelledby="sharing-heading">
